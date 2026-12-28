@@ -1,24 +1,30 @@
- # KEKELI
+# KEKELI
 
-A website for my mum's shop in [Apkafu].
+A website for my mum's provisions shop in Apkafu.
 
 ## About the shop
-We sell "all kinds of provisions", "local cooking ingredients", "soap dishes" and "spray". Our customers are mostly [Youth].
+We sell all kinds of provisions and local cooking ingredients. Most customers
+who come to the shop are children. The website is mainly for parents and other
+adults who want to check products and prices.
 
 ## The problem
-Right now, customers find us by walking past .
-The website will help them [see products and prices / order / contact us].
+Customers mostly find us by walking past. The website will let people see what
+we sell and how much it costs, then contact or visit the shop.
 
 ## Pages
-- **Home:** A welcoming message with list of item we sell
-- **Products:** Everyday use like the water, biscuits, cooking items like onions and pepper etc, Bathing items like soap, bathing dish, towel and cosmetics like spay and pomade and many more
-- **Cart:** [chosen items, total and pretend checkout]
+- **Home:** a welcome message, a summary of what we sell and how to reach us
+- **Products:** items and prices, grouped into:
+  - Everyday items: water, biscuits and more
+  - Cooking ingredients: onions, pepper and more
+  - Bathing items: soap, soap dishes and towels
+  - Cosmetics: body spray, pomade and more
+- **Cart:** chosen items, total price and a practice checkout
 
 ## What a customer can do
 - Browse products and prices
 - Add items to a cart
-- Place a practice order (no real payment)
-- [Call / visit / message on WhatsApp]
+- Try a practice order (no real order or payment is made)
+- Visit, call or send a WhatsApp message
 
 ## Built with
 HTML, CSS and JavaScript, to be deployed on Cloudflare Pages.
