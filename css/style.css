@@ -1,0 +1,44 @@
+* {
+  box-sizing: border-box;
+}
+header {
+  background-color: #111827;
+  color: white;
+  padding: 16px;
+  text-align: center;
+
+}
+nav {
+  display: flex;
+  gap: 1.5rem;
+  padding: 0.75rem 1rem;
+  background-color: #111827; /* darker bar so it stands out */
+}
+
+nav a {
+  color: #ffffff;            /* bright white links */
+  text-decoration: none;     /* remove ugly underline */
+  font-weight: bold;
+  font-size: 1.05rem;
+}
+
+
+nav a:hover {
+  color: #38bdf8;            /* bright blue on hover */
+  text-decoration: underline;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+}
