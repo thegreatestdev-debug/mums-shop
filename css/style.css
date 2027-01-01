@@ -54,8 +54,35 @@ nav ul {
   padding: 8px;
 }
 
+.category-card {
+  margin: 0;
+}
+
+.category-card figcaption {
+  padding-top: 8px;
+}
+
+.category-card h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.category-card p {
+  margin: 6px 0 0;
+}
+
+.category-card button {
+  margin-top: 8px;
+}
+
 .card img {
   width: 100%;
   aspect-ratio: 1;
   object-fit: cover;
+}
+.flying {
+  position: fixed;
+  object-fit: cover;
+  pointer-events: none;
+  z-index: 10;
 }
