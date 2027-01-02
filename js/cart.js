@@ -8,10 +8,19 @@ function getCart() {
     return {};
   }
 }
+function getCartLink() {
+  const link = document.querySelector('nav a[data-cart-link], nav a[href="cart.html"]');
+  if (!link) {
+    throw new Error("Cart navigation link not found.");
+  }
+  return link;
+}
+
 function updateCartCount() {
-  const link = document.querySelector('nav a[href="cart.html"]');
+  const link = getCartLink();
   const total = Object.values(getCart()).reduce((sum, qty) => sum + qty, 0);
-  link.textContent = `Cart (${total})`;
+  const label = link.dataset.cartLabel || "Cart";
+  link.textContent = `${label} (${total})`;
 }
 
 function addToCart(name) {
@@ -23,7 +32,7 @@ function addToCart(name) {
 
 function flyToCart(img) {
   const from = img.getBoundingClientRect();
-  const to = document.querySelector('nav a[href="cart.html"]').getBoundingClientRect();
+  const to = getCartLink().getBoundingClientRect();
 
   const copy = img.cloneNode();
   copy.className = "flying";

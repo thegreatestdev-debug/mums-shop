@@ -3,35 +3,136 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>KEKELI | Provisions Shop</title>
-  <link rel="stylesheet" href="css/style.css">  
+  <meta name="description" content="Find everyday provisions, cooking ingredients, bathing essentials and cosmetics at KEKELI in Apkafu.">
+  <title>KEKELI | Your neighbourhood provisions shop</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <header>
-    <h1>Welcome to KEKELI</h1>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="products.html">Products</a></li>
-        <li><a href="cart.html">Cart</a></li>
-        <li><a href="#about">About Us</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+<body id="top" class="home-page">
+  <header class="home-header">
+    <div class="home-shell">
+      <p class="home-topline">A little closer to home. Your neighbourhood shop in Apkafu.</p>
+      <nav class="home-nav" aria-label="Main navigation">
+        <a class="home-brand" href="#top">KEKELI</a>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#shop">Products</a></li>
+          <li><a href="#basket" data-cart-link data-cart-label="Cart">Cart</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#visit">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <p>Your neighbourhood provisions shop.</p>
+    <section class="home-hero home-shell">
+      <div class="hero-copy">
+        <p class="home-eyebrow">Good things. Just around the corner.</p>
+        <h1>Everyday essentials.<br><span>A little more care.</span></h1>
+        <p class="hero-description">From your kitchen cupboard to your daily routine, find the provisions you need at your friendly neighbourhood shop.</p>
+        <a class="home-button" href="#shop">Browse the shop <span aria-hidden="true">→</span></a>
+        <p class="hero-location"><span aria-hidden="true">●</span> Locally rooted. In Apkafu.</p>
+      </div>
 
-    <section id="about">
-      <h2>About Us</h2>
-      <p>We sell provisions, local cooking ingredients, bathing items and cosmetics.</p>
+      <div class="hero-showcase" aria-label="A cupboard full of provisions">
+        <div class="hero-photo hero-photo-left">
+          <img src="product-images/palm_oil.jpg" alt="Palm oil">
+        </div>
+        <div class="hero-photo hero-photo-center">
+          <img src="product-images/salisa_tomato_paste.jpg" alt="Tomato paste">
+        </div>
+        <div class="hero-photo hero-photo-right">
+          <img src="product-images/hh_evaporated_milk.jpg" alt="Evaporated milk">
+        </div>
+        <h2>A cupboard full of possibilities.</h2>
+        <div class="hero-side-copy">
+          <p>KEKELI brings everyday essentials closer to home, with the warmth and care of your neighbourhood shop.</p>
+          <div class="hero-actions">
+            <a class="hero-button hero-button-primary" href="#shop"><span aria-hidden="true">→</span> Shop essentials</a>
+            <a class="hero-button" href="#about">View our story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-promises home-shell" aria-label="About our shop">
+      <div><span aria-hidden="true">01</span><p>Your everyday favourites</p></div>
+      <div><span aria-hidden="true">02</span><p>Prices in Ghana cedis</p></div>
+      <div><span aria-hidden="true">03</span><p>A friendly local shop</p></div>
+    </section>
+
+    <section class="home-section home-shell" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="home-eyebrow">The KEKELI shelf</p>
+          <h2>What's on your list?</h2>
+          <p>Browse our provisions and prices. Add your favourites to a practice basket.</p>
+        </div>
+        <label class="home-search">
+          <span class="visually-hidden">Search products</span>
+          <input id="product-search" type="search" placeholder="Try milk, soap, water…" autocomplete="off">
+        </label>
+      </div>
+
+      <div class="category-filters" role="group" aria-label="Filter products by category">
+        <button type="button" data-category="all" aria-pressed="true">All essentials</button>
+        <button type="button" data-category="Everyday items" aria-pressed="false">Everyday items</button>
+        <button type="button" data-category="Cooking ingredients" aria-pressed="false">Cooking ingredients</button>
+        <button type="button" data-category="Bathing items" aria-pressed="false">Bathing items</button>
+        <button type="button" data-category="Cosmetics" aria-pressed="false">Cosmetics</button>
+      </div>
+
+      <div class="home-products" id="home-products"></div>
+      <p class="home-no-results" id="home-no-results" hidden>No products match your search.</p>
+    </section>
+
+    <section class="home-basket" id="basket">
+      <div class="home-shell basket-layout">
+        <div>
+          <p class="home-eyebrow">Just for practice</p>
+          <h2>Your little basket</h2>
+          <p>Make a list and try it out. No real orders or payments are made here.</p>
+        </div>
+        <div class="basket-card">
+          <p class="basket-empty" id="basket-empty">Your basket is waiting. Add a few favourites from the shop above.</p>
+          <ul class="basket-items" id="basket-items" hidden></ul>
+          <div class="basket-total"><span>Total</span><strong>GH₵ <span id="basket-total">0</span></strong></div>
+          <a class="home-button home-button-dark" href="#shop">Continue shopping <span aria-hidden="true">→</span></a>
+          <p class="basket-note">Demo only. No online payments or real orders.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-about home-shell" id="about">
+      <div>
+        <p class="home-eyebrow">More than a shop</p>
+        <h2>For the everyday.<br>For our neighbourhood.</h2>
+      </div>
+      <p>KEKELI is your neighbourhood provisions shop in Apkafu. We sell everyday items, local cooking ingredients, bathing essentials and cosmetics. Check what you need here, then come and see us at the shop.</p>
+    </section>
+
+    <section class="home-visit home-shell" id="visit">
+      <div>
+        <p class="home-eyebrow">Come by and say hello</p>
+        <h2>A little closer to home.</h2>
+        <p>Your neighbourhood shop in Apkafu.</p>
+      </div>
+      <a class="home-button" href="#shop">Browse the shop <span aria-hidden="true">→</span></a>
     </section>
   </main>
 
-  <footer id="contact">
-    <h2>Contact</h2>
-    <p>Visit our shop in Apkafu.</p>
+  <footer class="home-footer">
+    <div class="home-shell footer-content">
+      <div>
+        <a class="home-brand" href="#top">KEKELI</a>
+        <p>Your neighbourhood provisions shop. Visit us in Apkafu.</p>
+      </div>
+      <p>© 2027 KEKELI. Practice shop · No online payments or real orders.</p>
+    </div>
   </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>
