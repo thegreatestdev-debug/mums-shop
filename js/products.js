@@ -5,7 +5,7 @@ const products = [
 ];
 
 const categoryProducts = [
-    { name: "Salt", price: 10, image: "product-images/salt.jpg" },
+    { name: "Salt", price: 5, image: "product-images/salt.jpg" },
     { name: "Palm oil", price: 15, image: "product-images/palm_oil.jpg" },
     { name: "Salisa Tomato Paste", price: 10, image: "product-images/salisa_tomato_paste.jpg" },
     { name: "Cindy Sardine", price: 10, image: "product-images/cindy_sardine.jpg" },

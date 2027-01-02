@@ -1,11 +1,13 @@
 function getCart() {
   try {
-    return JSON.parse(localStorage.getItem("cart")) || {};
+    const cart = JSON.parse(localStorage.getItem("cart")) || {};
+    return Object.fromEntries(
+      Object.entries(cart).filter(([name, qty]) => Number.isInteger(qty) && qty > 0)
+    );
   } catch {
     return {};
   }
 }
-
 function updateCartCount() {
   const link = document.querySelector('nav a[href="cart.html"]');
   const total = Object.values(getCart()).reduce((sum, qty) => sum + qty, 0);
